@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<PawnKindDef Name="Anneli_Oubliee_Shambler_KindBase" ParentName="Anneli_KindBase" Abstract="True">
-		<label>Anneli_Shambler</label>
+		<label>Anneli Shambler</label>
 		<defaultFactionType>Entities</defaultFactionType>
 		<initialWillRange>0~1</initialWillRange>
 		<initialResistanceRange>7~12</initialResistanceRange>

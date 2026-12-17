@@ -68,6 +68,9 @@
 				<meshType>Body</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
 				<useBodyType>true</useBodyType>
+				<!-- can be clipped -->
+				<clippingTag>Anneli_Apparel1AB</clippingTag>
+				<clipBorderWidth>0</clipBorderWidth>
 			</li>
 		</levels>
 	</NareisLib.MultiTexDef>
@@ -92,6 +95,9 @@
 				<meshType>Body</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
 				<useBodyType>true</useBodyType>
+				<!-- can be clipped -->
+				<clippingTag>Anneli_Apparel1AB</clippingTag>
+				<clipBorderWidth>0</clipBorderWidth>
 			</li>
 		</levels>
 	</NareisLib.MultiTexDef>

@@ -113,6 +113,14 @@
 				<drawOffsetWest>(0, 2.470, 0)</drawOffsetWest>
 				<meshType>Head</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_MiddleHair</li>
+					<li>Anneli_FrontHair</li>
+					<li>Anneli_BackHair</li>
+				</toClippingTags>
+				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_Bonnet</clippingMaskPath>
 			</li>
 		</levels>
 	</NareisLib.MultiTexDef>
@@ -137,6 +145,14 @@
 				<meshSize>(2.211,2.277)</meshSize><!-- mesh size 1.5*2(canvas size)*(0.737, 0.759)(head) -->
 				<meshType>Head</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_MiddleHair</li>
+					<li>Anneli_FrontHair</li>
+					<li>Anneli_BackHair</li>
+				</toClippingTags>
+				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_CarabinierHelmet</clippingMaskPath>
 			</li>
 		</levels>
 	</NareisLib.MultiTexDef>
@@ -161,6 +177,14 @@
 				<meshSize>(2.211,2.277)</meshSize><!-- mesh size 1.5*2(canvas size)*(0.737, 0.759)(head) -->
 				<meshType>Head</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_MiddleHair</li>
+					<li>Anneli_FrontHair</li>
+					<li>Anneli_BackHair</li>
+				</toClippingTags>
+				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_CuirassierHelmet</clippingMaskPath>
 			</li>
 			<li>
 				<prefix>
@@ -222,6 +246,14 @@
 				<drawOffsetWest>(0, 2.470, 0)</drawOffsetWest>
 				<meshType>Head</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_MiddleHair</li>
+					<li>Anneli_FrontHair</li>
+					<li>Anneli_BackHair</li>
+				</toClippingTags>
+				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_Kerchief</clippingMaskPath>
 			</li>
 		</levels>
 	</NareisLib.MultiTexDef>
@@ -245,6 +277,14 @@
 				<drawOffsetWest>(0, 2.433, 0)</drawOffsetWest>
 				<meshType>Head</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_MiddleHair</li>
+					<li>Anneli_FrontHair</li>
+					<li>Anneli_BackHair</li>
+				</toClippingTags>
+				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_LaceVeil</clippingMaskPath>
 			</li>
 			<li>
 				<prefix>
@@ -282,6 +322,14 @@
 				<drawOffsetWest>(0, 2.433, 0)</drawOffsetWest>
 				<meshType>Head</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_MiddleHair</li>
+					<li>Anneli_FrontHair</li>
+					<li>Anneli_BackHair</li>
+				</toClippingTags>
+				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_NunVeil</clippingMaskPath>
 			</li>
 			<li>
 				<prefix>
@@ -319,6 +367,14 @@
 				<drawOffsetWest>(0, 2.470, 0)</drawOffsetWest>
 				<meshType>Head</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_MiddleHair</li>
+					<li>Anneli_FrontHair</li>
+					<li>Anneli_BackHair</li>
+				</toClippingTags>
+				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_PictureHat</clippingMaskPath>
 			</li>
 			<li>
 				<prefix>
@@ -403,6 +459,14 @@
 				<drawOffsetWest>(0, 2.433, 0)</drawOffsetWest>
 				<meshType>Head</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_MiddleHair</li>
+					<li>Anneli_FrontHair</li>
+					<li>Anneli_BackHair</li>
+				</toClippingTags>
+				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_StrawBonnet</clippingMaskPath>
 			</li>
 			<li>
 				<prefix>
@@ -486,6 +550,14 @@
 				<drawOffsetWest>(0, 2.470, 0)</drawOffsetWest>
 				<meshType>Head</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_MiddleHair</li>
+					<li>Anneli_FrontHair</li>
+					<li>Anneli_BackHair</li>
+				</toClippingTags>
+				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_TopHat</clippingMaskPath>
 			</li>
 		</levels>
 	</NareisLib.MultiTexDef>
@@ -509,6 +581,14 @@
 				<drawOffsetWest>(0, 2.470, 0)</drawOffsetWest>
 				<meshType>Head</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_MiddleHair</li>
+					<li>Anneli_FrontHair</li>
+					<li>Anneli_BackHair</li>
+				</toClippingTags>
+				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_Tricorne</clippingMaskPath>
 			</li>
 		</levels>
 	</NareisLib.MultiTexDef>

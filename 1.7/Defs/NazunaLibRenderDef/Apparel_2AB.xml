@@ -20,6 +20,18 @@
 				<meshType>Body</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
 				<useBodyType>true</useBodyType>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_Apparel1B</li>
+					<li>Anneli_Apparel1AB</li>
+					<li>Anneli_Apparel1ABC</li>
+				</toClippingTags>
+				<clippingMaskPath>2AB/clipMask/Anneli_Oubliee_DressA</clippingMaskPath>
+				<priority>5</priority>
+				<!-- can be clipped -->
+				<clippingTag>Anneli_Apparel2AB</clippingTag>
+				<clipBorderWidth>1.25</clipBorderWidth>
 			</li>
 			<li>
 				<prefix>
@@ -61,6 +73,18 @@
 				<meshType>Body</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
 				<useBodyType>true</useBodyType>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_Apparel1B</li>
+					<li>Anneli_Apparel1AB</li>
+					<li>Anneli_Apparel1ABC</li>
+				</toClippingTags>
+				<clippingMaskPath>2AB/clipMask/Anneli_Oubliee_DressB</clippingMaskPath>
+				<priority>5</priority>
+				<!-- can be clipped -->
+				<clippingTag>Anneli_Apparel2AB</clippingTag>
+				<clipBorderWidth>1.25</clipBorderWidth>
 			</li>
 			<li>
 				<prefix>
@@ -76,6 +100,9 @@
 				<meshType>Body</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
 				<useBodyType>true</useBodyType>
+				<!-- can be clipped -->
+				<clippingTag>Anneli_Apparel2AB</clippingTag>
+				<clipBorderWidth>1.25</clipBorderWidth>
 			</li>
 		</levels>
 	</NareisLib.MultiTexDef>
@@ -100,6 +127,18 @@
 				<meshType>Body</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
 				<useBodyType>true</useBodyType>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_Apparel1B</li>
+					<li>Anneli_Apparel1AB</li>
+					<li>Anneli_Apparel1ABC</li>
+				</toClippingTags>
+				<clippingMaskPath>2AB/clipMask/Anneli_Oubliee_DressC</clippingMaskPath>
+				<priority>5</priority>
+				<!-- can be clipped -->
+				<clippingTag>Anneli_Apparel2AB</clippingTag>
+				<clipBorderWidth>1.25</clipBorderWidth>
 			</li>
 		</levels>
 	</NareisLib.MultiTexDef>
@@ -124,6 +163,18 @@
 				<meshType>Body</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
 				<useBodyType>true</useBodyType>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_Apparel1B</li>
+					<li>Anneli_Apparel1AB</li>
+					<li>Anneli_Apparel1ABC</li>
+				</toClippingTags>
+				<clippingMaskPath>2AB/clipMask/Anneli_Oubliee_LongDressA</clippingMaskPath>
+				<priority>5</priority>
+				<!-- can be clipped -->
+				<clippingTag>Anneli_Apparel2AB</clippingTag>
+				<clipBorderWidth>1.25</clipBorderWidth>
 			</li>
 			<li>
 				<prefix>
@@ -188,21 +239,18 @@
 				<meshType>Body</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
 				<useBodyType>true</useBodyType>
-			</li>
-			<li>
-				<prefix>
-					<li>Anneli_Cropped_Oubliee_LongDressB</li>
-				</prefix>
-				<renderLayer>Apparel</renderLayer>
-				<textureLevelsName>Anneli_Apparel2AB_Cropped</textureLevelsName>
-				<drawOffsetSouth>(0, 1.317, 0)</drawOffsetSouth>
-				<drawOffsetEast>(0, 1.317, 0)</drawOffsetEast>
-				<drawOffsetNorth>(0, 1.317, 0)</drawOffsetNorth>
-				<drawOffsetWest>(0, 1.317, 0)</drawOffsetWest>
-				<renderSwitch>(0, 1, 0)</renderSwitch>
-				<meshType>Body</meshType>
-				<useStaticYOffset>true</useStaticYOffset>
-				<useBodyType>true</useBodyType>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_Apparel1B</li>
+					<li>Anneli_Apparel1AB</li>
+					<li>Anneli_Apparel1ABC</li>
+				</toClippingTags>
+				<clippingMaskPath>2AB/clipMask/Anneli_Oubliee_LongDressB</clippingMaskPath>
+				<priority>5</priority>
+				<!-- can be clipped -->
+				<clippingTag>Anneli_Apparel2AB</clippingTag>
+				<clipBorderWidth>1.25</clipBorderWidth>
 			</li>
 		</levels>
 	</NareisLib.MultiTexDef>
@@ -227,6 +275,15 @@
 				<meshType>Body</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
 				<useBodyType>true</useBodyType>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_Apparel1B</li>
+					<li>Anneli_Apparel1AB</li>
+					<li>Anneli_Apparel1ABC</li>
+				</toClippingTags>
+				<clippingMaskPath>2AB/clipMask/Anneli_Oubliee_LongDressC</clippingMaskPath>
+				<priority>5</priority>
 			</li>
 			<li>
 				<prefix>
@@ -306,6 +363,18 @@
 				<meshType>Body</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
 				<useBodyType>true</useBodyType>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_Apparel1B</li>
+					<li>Anneli_Apparel1AB</li>
+					<li>Anneli_Apparel1ABC</li>
+				</toClippingTags>
+				<clippingMaskPath>2AB/clipMask/Anneli_Oubliee_NunDressA</clippingMaskPath>
+				<priority>5</priority>
+				<!-- can be clipped -->
+				<clippingTag>Anneli_Apparel2AB</clippingTag>
+				<clipBorderWidth>1.25</clipBorderWidth>
 			</li>
 		</levels>
 	</NareisLib.MultiTexDef>
@@ -330,6 +399,18 @@
 				<meshType>Body</meshType>
 				<useStaticYOffset>true</useStaticYOffset>
 				<useBodyType>true</useBodyType>
+				<!-- can clip other levels -->
+				<hasClippingMask>true</hasClippingMask>
+				<toClippingTags>
+					<li>Anneli_Apparel1B</li>
+					<li>Anneli_Apparel1AB</li>
+					<li>Anneli_Apparel1ABC</li>
+				</toClippingTags>
+				<clippingMaskPath>2AB/clipMask/Anneli_Oubliee_NunDressB</clippingMaskPath>
+				<priority>5</priority>
+				<!-- can be clipped -->
+				<clippingTag>Anneli_Apparel2AB</clippingTag>
+				<clipBorderWidth>1.25</clipBorderWidth>
 			</li>
 		</levels>
 	</NareisLib.MultiTexDef>
