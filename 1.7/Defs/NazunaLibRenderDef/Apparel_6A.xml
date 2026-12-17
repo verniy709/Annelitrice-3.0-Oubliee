@@ -116,9 +116,7 @@
 				<!-- can clip other levels -->
 				<hasClippingMask>true</hasClippingMask>
 				<toClippingTags>
-					<li>Anneli_MiddleHair</li>
 					<li>Anneli_FrontHair</li>
-					<li>Anneli_BackHair</li>
 				</toClippingTags>
 				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_Bonnet</clippingMaskPath>
 			</li>
@@ -148,9 +146,7 @@
 				<!-- can clip other levels -->
 				<hasClippingMask>true</hasClippingMask>
 				<toClippingTags>
-					<li>Anneli_MiddleHair</li>
 					<li>Anneli_FrontHair</li>
-					<li>Anneli_BackHair</li>
 				</toClippingTags>
 				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_CarabinierHelmet</clippingMaskPath>
 			</li>
@@ -180,9 +176,7 @@
 				<!-- can clip other levels -->
 				<hasClippingMask>true</hasClippingMask>
 				<toClippingTags>
-					<li>Anneli_MiddleHair</li>
 					<li>Anneli_FrontHair</li>
-					<li>Anneli_BackHair</li>
 				</toClippingTags>
 				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_CuirassierHelmet</clippingMaskPath>
 			</li>
@@ -249,9 +243,7 @@
 				<!-- can clip other levels -->
 				<hasClippingMask>true</hasClippingMask>
 				<toClippingTags>
-					<li>Anneli_MiddleHair</li>
 					<li>Anneli_FrontHair</li>
-					<li>Anneli_BackHair</li>
 				</toClippingTags>
 				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_Kerchief</clippingMaskPath>
 			</li>
@@ -280,9 +272,7 @@
 				<!-- can clip other levels -->
 				<hasClippingMask>true</hasClippingMask>
 				<toClippingTags>
-					<li>Anneli_MiddleHair</li>
 					<li>Anneli_FrontHair</li>
-					<li>Anneli_BackHair</li>
 				</toClippingTags>
 				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_LaceVeil</clippingMaskPath>
 			</li>
@@ -325,9 +315,7 @@
 				<!-- can clip other levels -->
 				<hasClippingMask>true</hasClippingMask>
 				<toClippingTags>
-					<li>Anneli_MiddleHair</li>
 					<li>Anneli_FrontHair</li>
-					<li>Anneli_BackHair</li>
 				</toClippingTags>
 				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_NunVeil</clippingMaskPath>
 			</li>
@@ -370,9 +358,7 @@
 				<!-- can clip other levels -->
 				<hasClippingMask>true</hasClippingMask>
 				<toClippingTags>
-					<li>Anneli_MiddleHair</li>
 					<li>Anneli_FrontHair</li>
-					<li>Anneli_BackHair</li>
 				</toClippingTags>
 				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_PictureHat</clippingMaskPath>
 			</li>
@@ -462,9 +448,7 @@
 				<!-- can clip other levels -->
 				<hasClippingMask>true</hasClippingMask>
 				<toClippingTags>
-					<li>Anneli_MiddleHair</li>
 					<li>Anneli_FrontHair</li>
-					<li>Anneli_BackHair</li>
 				</toClippingTags>
 				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_StrawBonnet</clippingMaskPath>
 			</li>
@@ -553,9 +537,7 @@
 				<!-- can clip other levels -->
 				<hasClippingMask>true</hasClippingMask>
 				<toClippingTags>
-					<li>Anneli_MiddleHair</li>
 					<li>Anneli_FrontHair</li>
-					<li>Anneli_BackHair</li>
 				</toClippingTags>
 				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_TopHat</clippingMaskPath>
 			</li>
@@ -584,9 +566,7 @@
 				<!-- can clip other levels -->
 				<hasClippingMask>true</hasClippingMask>
 				<toClippingTags>
-					<li>Anneli_MiddleHair</li>
 					<li>Anneli_FrontHair</li>
-					<li>Anneli_BackHair</li>
 				</toClippingTags>
 				<clippingMaskPath>6A/clipMask/Anneli_Oubliee_Tricorne</clippingMaskPath>
 			</li>
